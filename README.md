@@ -1,17 +1,19 @@
-# Clarity Council MCP Server
+# Clarity Council
 
-A Model Context Protocol (MCP) server that provides AI-powered consultation from a council of expert personas. It exposes four tools:
+A markdown-only skill suite providing AI-powered consultation from a council of expert personas.
 
-- `council_consult`: consult multiple personas and return a synthesis
-- `council_discuss`: interactive multi-turn discussion with clarifications and debate
-- `persona_consult`: consult a single persona
-- `council_define_personas`: view and override persona contracts in this workspace
+No runtime. No server. No MCP protocol. Drop the skills into any LLM harness and use them directly.
 
-Quick links:
+## Skills
 
-- See docs/index.md for a navigable docs index
-- See docs/personas.md for persona behavior and roles
-- See docs/tools.md for tool reference and usage examples
-- See docs/usage.md for setup, server endpoints, and quickstart
+- [skills/council_consult.md](skills/council_consult.md) — consult multiple personas and return a synthesis
+- [skills/persona_consult.md](skills/persona_consult.md) — consult a single persona
+- [skills/council_define_personas.md](skills/council_define_personas.md) — view and override persona contracts
+- [skills/council_discuss.md](skills/council_discuss.md) — interactive multi-turn discussion
 
-If you’re using a VS Code MCP client, point it at `http://localhost:8080` or `https://localhost:8000` and call the tools directly.
+## Reference
+
+- Skill graph: [skills/SKILL_GRAPH.md](skills/SKILL_GRAPH.md)
+- Runbook: [skills/RUNBOOK.md](skills/RUNBOOK.md)
+- Personas: [skills/personas/PERSONAS.md](skills/personas/PERSONAS.md)
+

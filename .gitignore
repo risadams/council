@@ -54,5 +54,6 @@ out/
 *.crt
 certs/
 secrets/
+.council/
 
 *.pdf
